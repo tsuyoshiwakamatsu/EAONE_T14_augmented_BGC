@@ -27,9 +27,9 @@
 - NERSC: Reprocess SubMAPP along Argo floats in
      - Norwegian Sea: 1902698, 1902602, 3902114, 6903582
      - Conduct inter-comparison analysis
-- CNR: Provide ML-based data along Argo floats in  
+- OGS: Provide ML-based data along Argo floats in  
      - Norwegian Sea: 3902114, 6903582
-     - Mediterranean Sea: 5906993, 3902500
+     - Mediterranean Sea: 5906993, 3902500 
  
 ### Argo float selection
 
