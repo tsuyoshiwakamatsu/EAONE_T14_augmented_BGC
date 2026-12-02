@@ -52,12 +52,12 @@
 
 | WMO | Type | TEMP | PSAL | DOX2 | CPHL | BBP700 | Operation Period | SOCA | OGS | SubMAPP |
 |---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|---|
-| [1902605](https://fleetmonitoring.euro-argo.eu/float/1902605) | BGC | ✓ | ✓ | ✓ | ✓ | ✓ | 2023-11-20 – current | ● |   |   |
-| [2903797](https://fleetmonitoring.euro-argo.eu/float/2903797) | BGC | ✓ | ✓ | ✓ | ✓ | ✓ | 2021-07-08 – 2024-12-25 | ● |   |   |
+| [1902605](https://fleetmonitoring.euro-argo.eu/float/1902605) | BGC | ✓ | ✓ | ✓ | ✓ | ✓ | 2023-11-20 – current | ● |(✓)|   |
+| [2903797](https://fleetmonitoring.euro-argo.eu/float/2903797) | BGC | ✓ | ✓ | ✓ | ✓ | ✓ | 2021-07-08 – 2024-12-25 | ● |(✓)|   |
 | [5906993](https://fleetmonitoring.euro-argo.eu/float/5906993) | O2  | ✓ | ✓ | ✓ |   |   | 2023-11-26 – current | ● | ✓ |   |
 | [3902500](https://fleetmonitoring.euro-argo.eu/float/3902500) | O2  | ✓ | ✓ | ✓ |   |   | 2023-05-05 – 2026-10-22 | ● | ✓ |   |
 
-**Note:** ✓ Available parameters; ● SOCA reprocessing ; ○ SubMAPP reprocessing 
+**Note:** ✓ Available parameters; ● SOCA reprocessing ; ○ SubMAPP reprocessing ; (✓) OGS potential reconstruction
 
 <img src="figs/float_selection_med.png" alt="Argo Floats in Mediterranean Sea" width="90%">
 
