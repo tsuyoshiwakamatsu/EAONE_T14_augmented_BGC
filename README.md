@@ -29,7 +29,8 @@
      - Conduct inter-comparison analysis
 - OGS: Provide ML-based data along Argo floats in  
      - Norwegian Sea: 3902114, 6903582
-     - Mediterranean Sea: 5906993, 3902500 
+     - Mediterranean Sea: 5906993, 3902500
+     - (If possible) Reprocessing along 1902698, 1902602, 1902605, 2903797
  
 ### Argo float selection
 
