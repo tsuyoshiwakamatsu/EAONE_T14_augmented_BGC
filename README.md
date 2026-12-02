@@ -79,11 +79,11 @@
 | Package | vs SOCA | vs OGS | vs SubMAPP | vs BGC Argo |
 |---|:---:|:---:|:---:|---|
 | SOCA     |     |  ●  |  ● | ● |
-| OGS      |  ✓  |     | ✓  |   |
+| OGS      |  ✓  |     | ✓  |(✓)|
 | SubMAPP  |  ○ |  ○ |     | ○ |
 | BGC Argo |  ✓  |  ✓  |  ✓ |   | 
 
-**Note:** ● SOCA reprocessing ; ○ SubMAPP reprocessing ; ✓ Existing Product
+**Note:** ● SOCA reprocessing ; ○ SubMAPP reprocessing ; ✓ Existing Product; (✓) OGS potential reprocessing
 
 #### Mediterranean Sea O2 Argo (5906993, 3902500)
 
@@ -101,9 +101,9 @@
 | Package | vs SOCA | vs OGS | vs SubMAPP | vs BGC Argo |
 |---|:---:|:---:|:---:|---|
 | SOCA     |     |  ●  |    | ● |
-| OGS      |  ✓  |     |    |  |
+| OGS      |  ✓  |     |    |(✓)|
 | SubMAPP  |    |    |     |  |
 | BGC Argo |  ✓  |    |    |   | 
 
-**Note:** ● SOCA reprocessing ; ○ SubMAPP reprocessing ; ✓ Existing Product
+**Note:** ● SOCA reprocessing ; ○ SubMAPP reprocessing ; ✓ Existing Product; (✓) OGS potential reprocessing
 
