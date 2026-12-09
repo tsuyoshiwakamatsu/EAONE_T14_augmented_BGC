@@ -1,5 +1,7 @@
 ## EAONE Task 1.4 augmented BGC profiles inter-comparisons
 
+### Schedule
+
 ### Settings
 
 - Depth range: 0-300m
@@ -25,15 +27,19 @@
      - Norwegian Sea: 1902698, 1902602, 3902114, 6903582
      - Mediterranean Sea: 1902605, 2903797, 5906993, 3902500
      - Provide SOCA algorithm reference
+     - Provide augmented BGC profiles
 - NERSC: Reprocess SubMAPP along Argo floats in
      - Norwegian Sea: 1902698, 1902602, 3902114, 6903582
      - Conduct inter-comparison analysis
      - Provide SubMAPP algorithm reference
+     - Provide augmented BGC profiles
+     - Convert augmented BGC profiles to netcdf files (published on Zenodo as supplements to T1.4d-e report)
 - OGS: Provide ML-based data along Argo floats in  
      - Norwegian Sea: 3902114, 6903582
      - Mediterranean Sea: 5906993, 3902500
      - (If possible) Reprocessing along 1902698, 1902602, 1902605, 2903797
      - Provide CNN algorithm reference
+     - Provide augmented BGC profiles
  
 ### Argo float selection
 
