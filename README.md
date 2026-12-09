@@ -24,13 +24,16 @@
 - CNRS: Reprocess SOCA along Argo floats in
      - Norwegian Sea: 1902698, 1902602, 3902114, 6903582
      - Mediterranean Sea: 1902605, 2903797, 5906993, 3902500
+     - Provide SOCA algorithm reference
 - NERSC: Reprocess SubMAPP along Argo floats in
      - Norwegian Sea: 1902698, 1902602, 3902114, 6903582
      - Conduct inter-comparison analysis
+     - Provide SubMAPP algorithm reference
 - OGS: Provide ML-based data along Argo floats in  
      - Norwegian Sea: 3902114, 6903582
      - Mediterranean Sea: 5906993, 3902500
      - (If possible) Reprocessing along 1902698, 1902602, 1902605, 2903797
+     - Provide CNN algorithm reference
  
 ### Argo float selection
 
