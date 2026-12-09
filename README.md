@@ -1,6 +1,8 @@
 ## EAONE Task 1.4 augmented BGC profiles inter-comparisons
 
 ### Schedule
+- D1.4 report internal deadline: 2027-03-31
+- D1.4 report submission deadline: 2027-04-30
 
 ### Settings
 
